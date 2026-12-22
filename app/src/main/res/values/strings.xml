@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Encrypted Chat</string>
+    <string name="message_hint">Type an encrypted message…</string>
+    <string name="send">Send</string>
+    <string name="empty_message">Please type a message first.</string>
+    <string name="error_tampered">Message failed authentication — it may have been tampered with.</string>
+    <string name="error_crypto">Encryption error: %1$s</string>
+    <string name="error_unreadable_history">[unreadable stored message]</string>
+</resources>
